@@ -1,0 +1,6 @@
+{
+  "name": "AURÉSCENT",
+  "description": "A premium modern perfume brand website with a luxurious dark aesthetic, immersive 3D floating layouts, holographic animations, and seamless WhatsApp ordering integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
